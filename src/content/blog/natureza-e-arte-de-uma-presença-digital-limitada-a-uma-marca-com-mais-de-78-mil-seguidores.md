@@ -3,7 +3,7 @@ title: "Natureza e Arte: de uma presença digital limitada a uma marca com mais
   de 78 mil seguidores"
 subtitle: Como a Insider Mídia ajudou a estruturar o marketing de um viveiro de
   plantas, unindo conteúdo, mídia paga e estratégia comercial.
-cover: /uploads/03.png
+cover: https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcStWrVKWPTSpWly6n6-FXaAety50E3lWEtMA5XMF962ABcaN5F6XghTD9UD&s=10
 logo: /uploads/03.png
 category: Cases de Sucesso
 author: Gabriel de Oliveira
