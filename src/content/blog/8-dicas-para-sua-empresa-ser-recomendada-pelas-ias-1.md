@@ -24,7 +24,7 @@ Durante muito tempo, a preocupação dos empresários era aparecer na primeira p
 
 Esse trabalho faz parte do que chamamos de GEO (Generative Engine Optimization), ou otimização para mecanismos de busca generativos.
 
-Se eu fosse empresário e tivesse poucas horas por mês para investir nessa estratégia, concentraria meus esforços nas seguintes ações.
+Eu como empresário, e se tivesse poucas horas por mês para investir nessa estratégia, concentraria meus esforços nas seguintes ações:
 
 ## 1. Descubra de onde a inteligência artificial está tirando suas recomendações
 
